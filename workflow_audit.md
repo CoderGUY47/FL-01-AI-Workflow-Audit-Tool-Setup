@@ -33,11 +33,14 @@ The following table audits 14 recurring tasks from a real weekly schedule across
 
 ---
 
-## Part 2: Configured Claude Project & Custom Instructions
+## Part 2: Configured Custom Instructions (Claude & Free Tier Toolkit)
 
-### Claude Project Custom Instructions
+> [!NOTE]
+> **Free Toolkit & Zero-Cost Compatibility**: If the Claude Projects feature requires a paid subscription on your account, the custom instructions template below is fully compatible with **Claude Free Custom Instructions** or **ChatGPT Free Custom Instructions** (`Settings -> Custom Instructions`).
 
-The following prompt is saved under **Project Instructions** in the Claude Project named **"AI Intern Engineering Workspace"**:
+### Custom Instructions Prompt Template
+
+Configure the following prompt under **Custom Instructions / System Prompt**:
 
 ```markdown
 # Role & Identity
@@ -55,10 +58,10 @@ You are assisting a Software Engineering & AI Intern working on full-stack web a
 3. Agentic System Engineering: Designing robust agent workflows and developer tooling.
 ```
 
-### Configured Claude Project Screenshot Evidence
+### Configured Custom Instructions Screenshot Evidence
 
-![Claude Project Configuration Screenshot](./assets/screenshots/claude_project_setup.png)  
-*(Configured Claude Project showing saved custom instructions, identity, tone preferences, and goals)*
+![Custom Instructions Configuration Screenshot](./assets/screenshots/claude_project_setup.png)  
+*(Configured Custom Instructions showing saved identity, tone preferences, and goals in Claude/ChatGPT free toolkit UI)*
 
 ---
 
@@ -102,11 +105,11 @@ The three audit tasks selected to carry forward and optimize in **FL-02**, **FL-
 
 ---
 
-## Part 4: Toolkit Account & Course Enrollment Summary
+## Part 4: Free Toolkit Account & Course Enrollment Summary
 
-| Setup Item | Requirement | Status | Evidence Location |
-| :--- | :--- | :---: | :--- |
-| **Claude Account** | Free/Pro account on Anthropic | ✅ Active | Configured Project Workspace |
-| **ChatGPT Account** | Free/Plus account on OpenAI | ✅ Active | Initialized for model comparison |
-| **Anthropic Academy** | Enroll in *AI Fluency: Framework & Foundations* | ✅ Enrolled | Module 1 Completed |
-| **Claude Project** | Create 1 project with custom instructions | ✅ Configured | Part 2 above & `claude_project_setup.md` |
+| Setup Item | Platform | Tier | Status | Evidence Location |
+| :--- | :--- | :--- | :---: | :--- |
+| **Claude Free Account** | Claude.ai | Free | ✅ Active | Free tier workspace |
+| **ChatGPT Free Account** | OpenAI | Free | ✅ Active | Initialized for multi-model comparison |
+| **Anthropic Academy** | Anthropic | Free | ✅ Enrolled | Module 1 Completed |
+| **Custom Instructions** | Claude / ChatGPT | Free / Pro | ✅ Configured | Part 2 above & `claude_project_setup.md` |
